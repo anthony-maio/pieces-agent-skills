@@ -1,6 +1,12 @@
 # Pieces Agent Skills
 
-A collection of advanced agentic skills for Pieces OS, focusing on deep research synthesis and MCP-based long-term memory interactions.
+Two advanced agentic skills for Pieces OS, focusing on deep research synthesis and MCP-based long-term memory interactions.
+
+One should be distributed to people who wish to integrate agents with Pieces MCP.
+
+One should be used in your deep research report generation which is what you can see failing me in my original screenshots.
+
+This, when given to an agent, is how I produced better reports from your existing framework.  Any of the models can handle this kind of synthesis so there is little advantage to throwing Opus level reasoning models here.
 
 ## Skills Included
 
